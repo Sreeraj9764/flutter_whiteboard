@@ -1,7 +1,8 @@
 name: flutter_whiteboard
 description: "A simple, full-screen drawing widget for Flutter apps."
+
 version: 0.0.1
-homepage:
+repository: https://github.com/Sreeraj9764/flutter_whiteboard
 
 environment:
   sdk: ^3.7.2
